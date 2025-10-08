@@ -1,0 +1,31 @@
+*{
+    background-color: chartreuse;
+}
+
+.one{
+    color: rgb(99, 99, 92);
+    background-color: rgb(219, 200, 200);
+    border-style:dashed;
+    border-color: rgb(189, 240, 223);
+}
+.two{
+    color: green;
+    background-color: blue;
+    border-style: groove;
+    border-color: beige;
+}
+
+#Gd{
+    color: blueviolet;
+    background-color: aquamarine;
+    border-style: dotted;
+    border-color: antiquewhite;
+}
+#we{
+    color: aqua;
+    background-color: beige;
+}
+#sc{
+    color: rgb(168, 96, 8);
+    background-color: aliceblue;
+}
